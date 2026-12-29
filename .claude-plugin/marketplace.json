@@ -10,7 +10,7 @@
       "name": "exportdefault-open",
       "source": "./",
       "displayName": "exportdefault open skills",
-      "description": "Write copy that says it once, build in verified slices, plan architecture, design interfaces, set up MCP servers.",
+      "description": "Write copy that says it once, build in verified slices, plan architecture, design interfaces, set up MCP servers, trim skills.",
       "category": "development",
       "tags": [
         "writing",

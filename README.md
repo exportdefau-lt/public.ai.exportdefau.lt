@@ -19,6 +19,7 @@ claude plugin install exportdefault-open@exportdefault-open
 | `design` | Design and review interfaces |
 | `base-design` | Set up a project's design system |
 | `setup-mcp` | Add or audit a remote MCP server |
+| `trim-skills` | Shorten skills and retire the ones you no longer need |
 
 Invoke them as `/exportdefault-open:<skill>`. The skills are opinionated defaults. Change them to fit your team.
 
