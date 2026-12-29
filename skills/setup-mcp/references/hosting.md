@@ -1,6 +1,6 @@
 # Hosting
 
-The server is a route in the app, so it runs where the app runs. Don't create a second host for it: that needs a second copy of the models, policies and secrets.
+The server is a route in the app, so it runs where the app runs. A second host would need a second copy of the models, policies and secrets.
 
 ## Any host
 
@@ -16,7 +16,7 @@ The server is a route in the app, so it runs where the app runs. Don't create a 
 $middleware->trustProxies(at: '*');
 ```
 
-After the first deploy, run [scripts/check_deploy.py](../scripts/check_deploy.py). Then connect each client.
+After the first deploy, run [scripts/check_deploy.py](../scripts/check_deploy.py):
 
 ```bash
 python3 scripts/check_deploy.py https://app.example.com/mcp
@@ -26,7 +26,7 @@ It needs no token. It checks that a call without one gets a 401, that every URL 
 
 ## A managed platform or your own server
 
-An app that already runs somewhere stays there. Read the host from the repo, or ask the user. For a new app:
+An app that already runs somewhere stays there. For a new app:
 
 | | Managed platform | Own server |
 | --- | --- | --- |

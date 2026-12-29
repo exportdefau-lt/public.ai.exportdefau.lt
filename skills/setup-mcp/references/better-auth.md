@@ -1,6 +1,6 @@
 # Better Auth (Next.js)
 
-Versions the example was written against: `better-auth` 1.7, `@better-auth/mcp` 1.7, `@modelcontextprotocol/sdk` 1.32, zod 4. Check them against the installed versions before copying.
+Written against `better-auth` 1.7, `@better-auth/mcp` 1.7, `@modelcontextprotocol/sdk` 1.32 and zod 4. Check the installed versions before copying.
 
 ## Auth plugin
 
@@ -29,7 +29,7 @@ export const auth = betterAuth({
 });
 ```
 
-Rate-limit the registration and sign-in endpoints; registration is public by design.
+Registration is public by design: rate-limit it, and the sign-in endpoints.
 
 ## Connections
 

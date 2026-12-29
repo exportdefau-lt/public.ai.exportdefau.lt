@@ -4,7 +4,7 @@ Both talk to the server through a real MCP client, so they see what an agent see
 
 ## Audit
 
-Run it before changing anything and again at the end. It prints the numbers the requirements set limits on.
+It prints the numbers the requirements set limits on.
 
 ```ts
 // mcp/audit.ts — pnpm mcp:audit
@@ -280,8 +280,6 @@ it('refuses a revoked connection, and its token too', function () {
 A personal access token stands in for the browser consent here. Test the consent screen and the refresh token once by hand: connect a client, revoke it, and see the next call fail.
 
 ## Report
-
-Print the audit before and after:
 
 | | Before | After |
 | --- | --- | --- |
