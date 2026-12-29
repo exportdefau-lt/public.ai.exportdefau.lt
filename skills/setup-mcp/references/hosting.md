@@ -16,12 +16,13 @@ The server is a route in the app, so it runs where the app runs. Don't create a 
 $middleware->trustProxies(at: '*');
 ```
 
-After the first deploy, check that every URL in these responses starts with `https://`. Then connect each client.
+After the first deploy, run [scripts/check_deploy.py](../scripts/check_deploy.py). Then connect each client.
 
 ```bash
-curl https://app.example.com/.well-known/oauth-protected-resource/mcp
-curl https://app.example.com/.well-known/oauth-authorization-server
+python3 scripts/check_deploy.py https://app.example.com/mcp
 ```
+
+It needs no token. It checks that a call without one gets a 401, that every URL in the metadata starts with `https://`, that each answer comes within 10 seconds, and that registration refuses an unknown redirect URL. If registration accepts that URL, the script prints the id of the test client to delete. For a host that sleeps, run it once while the host is asleep.
 
 ## A managed platform or your own server
 

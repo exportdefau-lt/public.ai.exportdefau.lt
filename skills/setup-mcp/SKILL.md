@@ -21,7 +21,7 @@ The server lives inside the app, on one HTTP route, behind the app's own OAuth. 
 5. **Tools.** Build them by the requirements, one toolset per slice (`exportdefault-open:build-in-slices`).
 6. **Test.** The integration test in [references/test.md](references/test.md) fails first for each new tool, then passes.
 7. **Numbers.** Print the audit again and report before and after.
-8. **Deploy.** Check the app's host against [references/hosting.md](references/hosting.md), then connect each client you support once.
+8. **Deploy.** Check the app's host against [references/hosting.md](references/hosting.md), run its deploy check, then connect each client you support once.
 
 ## Context
 

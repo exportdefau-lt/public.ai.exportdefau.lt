@@ -46,7 +46,13 @@ for (const t of tools) {
 }
 ```
 
-For Laravel, list the tools with `php artisan mcp:inspector mcp`, or post `tools/list` to the route with the token of a user who may use every tool, and run the same counts over the JSON. Laravel returns 15 tools per page by default: follow `nextCursor` until it is gone, or the counts miss the rest.
+For Laravel, or any other server that already runs, use [scripts/audit.py](../scripts/audit.py). It lists the tools over HTTP, page by page, and prints the same numbers in the format of the [report](#report). It needs only Python 3.9 and exits with 1 when something is over a limit.
+
+```bash
+MCP_TOKEN=$(cat token.txt) python3 scripts/audit.py http://localhost:8000/mcp
+```
+
+Use the token of a user who may use every tool, or the counts miss the hidden ones. For Laravel, make one in the local app the way `caller()` does in the [Pest test](#laravel). Never put the token itself in the command, and delete the file and the connection afterwards.
 
 ## Integration test
 
